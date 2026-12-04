@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T07:05:08.442Z",
+  "generatedAt": "2026-12-04T07:51:13.700Z",
   "records": 16,
   "sheetName": "Control",
   "headerRowIndex": 3,
@@ -37,5 +37,5 @@
   "sourceName": "SharePoint download.aspx con share id",
   "sourceUrl": "https://fiasec-my.sharepoint.com/personal/jcruzg_fias_org_ec/_layouts/15/download.aspx?share=IQD9_DrmEBFqSowUCslYrdfdARuxxJ1YNym-p5vYgaAsOd8",
   "contentType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
-  "bytes": 21503
+  "bytes": 21690
 }
